@@ -1,0 +1,61 @@
+.yt-black{
+  background-color: #0F0F0F;
+}
+.yt-red{
+  background-color: #ff0300;
+}
+.yt-white{
+  background-color: #F1F1F1;
+}
+.yt-lightblack{
+  background-color:#272727;
+}
+.yt-light{
+  background-color: #181818;
+}
+.yt-light1{
+  background-color: #212121;
+}
+.yt-gray{
+  background-color: gray;
+}
+.yt-gridtemplate{
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+}
+
+.icon-hover:hover {        
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+}
+.w-35{
+  width: 35%;
+}
+
+.yt-scrollbar::-webkit-scrollbar{
+  width: 10px;
+}
+.yt-scrollbar::-webkit-scrollbar-thumb{
+  border-radius: 10px;
+  background-color: #272727; 
+}
+.yt-scrollbar::-webkit-scrollbar-thumb:hover{
+  background-color: #272727; 
+}
+
+.bg-yt-light-black {
+  background-color: #272727 !important;
+  transition-duration: 1s !important;
+}
+
+
+.video-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.video-card {
+  width: 320px;
+}
